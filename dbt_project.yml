@@ -1,0 +1,7 @@
+name: recce_smoke_test
+version: "1.0.0"
+config-version: 2
+
+profile: smoke_test
+
+model-paths: ["models"]
